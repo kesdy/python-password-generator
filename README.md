@@ -6,7 +6,7 @@
 
 [🇬🇧 English](#-english) · [🇹🇷 Türkçe](#-türkçe)
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue) ![License](https://img.shields.io/badge/License-MIT) ![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20TR-orange)
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue) ![License](https://img.shields.io/badge/License-MIT-blue) ![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20TR-orange)
 
 </div>
 
