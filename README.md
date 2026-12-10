@@ -114,6 +114,6 @@ locales/          en.json, tr.json
 
 ## 📄 License · Lisans
 
-Apache License 2.0 – see [LICENSE](LICENSE). / Apache Lisansı 2.0 – [LICENSE](LICENSE) dosyasına bakın.
+MIT LISENCE – see [LICENSE](LICENSE). / MIT Lisansı – [LICENSE](LICENSE) dosyasına bakın.
 
-Made by **kesdy** & AkicaJS · © 2024
+Made by **kesdy** · © 2024
